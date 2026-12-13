@@ -1,0 +1,10 @@
+/out/
+*.zip
+*.sha256
+*.exe
+*.pdb
+*.user
+*.log
+*.pfx
+*.key
+.env*

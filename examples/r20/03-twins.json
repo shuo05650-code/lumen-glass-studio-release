@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "shapes": [
+    {
+      "kind": "ellipse",
+      "material": {
+        "type": "gradient",
+        "color": "#1A264A",
+        "opacity": 1,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "secondaryColor": "#503795",
+        "gradientDirection": 47
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 2.34,
+          "y": 2.34
+        },
+        "rotationDegrees": -23
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "crystal",
+        "color": "#4FE6F3",
+        "opacity": 0.96,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "animationEnabled": true,
+        "animationSpeed": 1.2
+      },
+      "transform": {
+        "position": {
+          "x": -76,
+          "y": 5
+        },
+        "scale": {
+          "x": 1.52,
+          "y": 1.52
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "pearlescent",
+        "color": "#EFA4CA",
+        "opacity": 0.94,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "animationEnabled": true,
+        "animationSpeed": 0.7,
+        "lightDirection": 190
+      },
+      "transform": {
+        "position": {
+          "x": 62,
+          "y": 8
+        },
+        "scale": {
+          "x": 1.79,
+          "y": 1.79
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "crystal",
+        "color": "#FFE4AB",
+        "opacity": 0.92,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85
+      },
+      "transform": {
+        "position": {
+          "x": 121,
+          "y": -97
+        },
+        "scale": {
+          "x": 0.42,
+          "y": 0.42
+        },
+        "rotationDegrees": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "shapes": [
+    {
+      "kind": "circle",
+      "material": { "color": "#416DB2", "opacity": 0.85 },
+      "transform": { "position": { "x": -105, "y": -30 }, "scale": { "x": 1, "y": 1 }, "rotationDegrees": 0 }
+    },
+    {
+      "kind": "path",
+      "material": { "color": "#3C8F79", "opacity": 0.8 },
+      "transform": { "position": { "x": 80, "y": 15 }, "scale": { "x": 1, "y": 1 }, "rotationDegrees": 18 },
+      "nodes": [
+        { "anchor": { "x": -65, "y": 35 }, "in": { "x": 42, "y": 20 }, "out": { "x": 15, "y": -36 } },
+        { "anchor": { "x": 0, "y": -55 }, "in": { "x": -20, "y": 0 }, "out": { "x": 26, "y": 0 } },
+        { "anchor": { "x": 65, "y": 35 }, "in": { "x": -15, "y": -25 }, "out": { "x": -45, "y": 16 } }
+      ]
+    }
+  ]
+}

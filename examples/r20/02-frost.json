@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "shapes": [
+    {
+      "kind": "circle",
+      "material": {
+        "type": "gradient",
+        "color": "#1477EC",
+        "opacity": 1,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "secondaryColor": "#14E6CA",
+        "gradientDirection": 46
+      },
+      "transform": {
+        "position": {
+          "x": -90,
+          "y": -46
+        },
+        "scale": {
+          "x": 1.56,
+          "y": 1.56
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "gradient",
+        "color": "#F9957B",
+        "opacity": 1,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "secondaryColor": "#9C42FB",
+        "gradientDirection": 130
+      },
+      "transform": {
+        "position": {
+          "x": 91,
+          "y": 42
+        },
+        "scale": {
+          "x": 1.52,
+          "y": 1.52
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "roundedRectangle",
+      "material": {
+        "type": "frostedGlass",
+        "color": "#CEE5FF",
+        "opacity": 0.72,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1.83,
+          "y": 1.83
+        },
+        "rotationDegrees": -14
+      }
+    }
+  ]
+}

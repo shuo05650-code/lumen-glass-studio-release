@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "shapes": [
+    {
+      "kind": "circle",
+      "material": {
+        "type": "gradient",
+        "color": "#2C2272",
+        "opacity": 1,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "secondaryColor": "#23B7FC",
+        "gradientDirection": 69
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1.7,
+          "y": 1.7
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "crystal",
+        "color": "#F89461",
+        "opacity": 0.92,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85
+      },
+      "transform": {
+        "position": {
+          "x": -124,
+          "y": -90
+        },
+        "scale": {
+          "x": 0.39,
+          "y": 0.39
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "circle",
+      "material": {
+        "type": "crystal",
+        "color": "#59C4F5",
+        "opacity": 0.92,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85
+      },
+      "transform": {
+        "position": {
+          "x": 117,
+          "y": 86
+        },
+        "scale": {
+          "x": 0.34,
+          "y": 0.34
+        },
+        "rotationDegrees": 0
+      }
+    },
+    {
+      "kind": "path",
+      "material": {
+        "type": "pearlescent",
+        "color": "#208AAD",
+        "opacity": 0.96,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "animationEnabled": true,
+        "animationSpeed": 0.55
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1.32,
+          "y": 1.32
+        },
+        "rotationDegrees": -8
+      },
+      "nodes": [
+        {
+          "anchor": {
+            "x": 0,
+            "y": -110
+          },
+          "in": {
+            "x": -14,
+            "y": 57
+          },
+          "out": {
+            "x": 19,
+            "y": 70
+          }
+        },
+        {
+          "anchor": {
+            "x": 103,
+            "y": 2
+          },
+          "in": {
+            "x": -64,
+            "y": -11
+          },
+          "out": {
+            "x": -63,
+            "y": 15
+          }
+        },
+        {
+          "anchor": {
+            "x": 0,
+            "y": 110
+          },
+          "in": {
+            "x": 14,
+            "y": -61
+          },
+          "out": {
+            "x": -16,
+            "y": -62
+          }
+        },
+        {
+          "anchor": {
+            "x": -103,
+            "y": 0
+          },
+          "in": {
+            "x": 68,
+            "y": 16
+          },
+          "out": {
+            "x": 63,
+            "y": -14
+          }
+        }
+      ]
+    }
+  ]
+}

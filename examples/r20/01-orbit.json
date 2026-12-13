@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "shapes": [
+    {
+      "kind": "circle",
+      "material": {
+        "type": "lens",
+        "color": "#52C4FE",
+        "opacity": 0.98,
+        "edgeStrength": 0.92,
+        "highlightIntensity": 0.85,
+        "refractionStrength": 0.88,
+        "edgeThickness": 0.76,
+        "tintOpacity": 0.18
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 2.12,
+          "y": 2.12
+        },
+        "rotationDegrees": 0
+      }
+    }
+  ]
+}
