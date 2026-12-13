@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Quick start](QUICKSTART.en.md) · [Install and verify](DOWNLOAD.md) · [Build](BUILD.md) · [QA](VALIDATION.md) · [Feedback](FEEDBACK.md)
 
-**R20 · 1.0.0-rc.4 · Windows x64**　An independent glass design and desktop Lens editor by shuo. This repository provides the MIT-licensed R20 source. The Windows candidate awaits release approval. You can [build from source](BUILD.md) now.
+**R20 · 1.0.0-rc.4 · Windows x64**　An independent glass design and desktop Lens editor by shuo. This repository provides the MIT-licensed R20 source. [Download the Windows x64 prerelease](https://github.com/shuo05650-code/lumen-glass-studio-release/releases/tag/v1.0.0-rc.4) or [build from source](BUILD.md).
 
 ![Welcome](media/en-welcome.png)
 

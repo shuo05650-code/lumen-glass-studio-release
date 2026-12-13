@@ -1,6 +1,6 @@
 # R20 · 1.0.0-rc.4 · 2026-12-13
 
-Windows x64 发布候选版，尚未正式发布。 / Windows x64 release candidate, pending approval.
+[Windows x64 预发行版 / Prerelease](https://github.com/shuo05650-code/lumen-glass-studio-release/releases/tag/v1.0.0-rc.4)
 
 - 以 MIT 许可开放 R20 源码，更新关于页和 GitHub 反馈入口。 / Opened R20 under MIT and updated About and GitHub feedback links.
 - 统一工具栏、材质控件和工作室配色，增加可编辑的「新透镜」路径。 / Updated toolbars, material controls and Studio. Added an editable New Lens path.

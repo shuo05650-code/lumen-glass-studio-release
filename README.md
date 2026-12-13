@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [快速入门](QUICKSTART.zh-CN.md) · [安装与校验](DOWNLOAD.md) · [构建](BUILD.md) · [QA](VALIDATION.md) · [反馈](FEEDBACK.md)
 
-**R20 · 1.0.0-rc.4 · Windows x64**　独立开发者 shuo 制作的玻璃图形与桌面透镜编辑器。本仓库提供 MIT 许可的 R20 源码。Windows 候选包待确认后发布，现可按[构建说明](BUILD.md)自行编译。
+**R20 · 1.0.0-rc.4 · Windows x64**　独立开发者 shuo 制作的玻璃图形与桌面透镜编辑器。本仓库提供 MIT 许可的 R20 源码。[下载 Windows x64 预发行版](https://github.com/shuo05650-code/lumen-glass-studio-release/releases/tag/v1.0.0-rc.4)，或按[构建说明](BUILD.md)自行编译。
 
 ![欢迎页](media/zh-welcome.png)
 
